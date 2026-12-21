@@ -24,7 +24,7 @@ Recorder Docker documentation: https://github.com/owntracks/docker-recorder/&#xD
   <Category>HomeAutomation: Tools: Other:</Category>
   <WebUI>http://[IP]:[PORT:8083]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.gravatar.com/avatar/fdcb529b23a27fd47fa84144675fe253?s=120&amp;amp;r=g&amp;amp;d=404</Icon>
+  <Icon>https://raw.githubusercontent.com/lucamarchiori/OwnTracksRecorderUnraid/main/images/owntracksrecorderunraid-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
